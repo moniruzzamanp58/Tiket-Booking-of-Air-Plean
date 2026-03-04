@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&display=swap"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        />
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="assets/vendor/slick/slick.css" />
+        <link rel="stylesheet" href="assets/vendor/slick/slick-theme.css" />
+        <link rel="stylesheet" href="assets/css/animate.css">
+        <link rel="stylesheet" href="style.css" />
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <link
+            rel="stylesheet"
+            href="assets/vendor/carouselTicker/css/carouselTicker.css"
+        />
+</head>
+<body class="page-about">
+  
+        <div id="header-sticky" class="header-menue">
+            <div>
+                <nav class="navbar navbar-expand-lg" aria-label="Offcanvas navbar large"> 
+                    <div class="container"> 
+                        <a class="navbar-brand" href="#">
+                            <img src="assets/img/logo.png" alt="">
+                        </a> 
+                    
+                        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar2"    aria-controls="offcanvasNavbar2" aria-label="Toggle navigation"> 
+                        
+                            <span class="navbar-toggler-icon"></span> 
+                        </button> 
+                        <div class="offcanvas offcanvas-end text-bg-secondary p-3" tabindex="-1" id="offcanvasNavbar2" aria-labelledby="offcanvasNavbar2Label"> 
+                            <div
+                            class="offcanvas-header"style="gap:200px;">
+                                <h5 class="offcanvas-title" id="offcanvasNavbar2Label">
+                                    <img src="assets/img/logo.png" alt="">
+                                </h5> 
+                                <div class="offcanvas__close">
+                                    <button style="background-color: green;border-radius: 40%;border: 1px solid;">
+                                    <i class="fas fa-times "></i>
+                                    </button>
+                                </div>
+                            </div> 
+                            <div class="offcanvas-bodys"> 
+                                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 gap-1">
+                                        <li class="nav-item">
+                                        <a class="nav-link" href="index.html">Home</a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                            <a class="nav-link active"
+                                            aria-current="page"
+                                            href="AboutUs.html"
+                                                >AboutUs</a
+                                            >
+                                        </li>
+
+
+                                        <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Destinations
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Our Destinations</a></li>
+                                            <li><a class="dropdown-item" href="#">Destinations Details</a></li>
+                                            
+                                        </ul>
+                                        </li>
+
+                                        <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Tour
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Our Tour</a></li>
+                                            <li><a class="dropdown-item" href="#">Tour Details</a></li>
+                                            
+                                        </ul>
+                                        </li>
+
+                                        <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Pages
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Activities</a></li>
+                                            <li><a class="dropdown-item" href="#">Activities Details</a></li>
+                                            <li><a class="dropdown-item" href="#">Our Team</a></li>
+                                            <li><a class="dropdown-item" href="#">Team Details</a></li>
+                                            <li><a class="dropdown-item" href="#">Our Faq</a></li>
+
+                                            
+                                        </ul>
+                                        </li>
+                                        <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Blog
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#">Blog Grid</a></li>
+                                            <li><a class="dropdown-item" href="#">Blog Class</a></li>
+                                            <li><a class="dropdown-item" href="#">Blog Details</a></li>
+                                        </ul>
+                                        </li>
+
+                                        <li class="nav-item">
+                                        <a class="nav-link" href="#">Contact us</a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                        <a class="nav-link search-trigger" href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                        </li>
+
+                                        <li class="nav-item">
+                                        <a class="nav-link Request text-center" href="#"> Request A Quote </a>
+                                        </li>
+                                                            
+                                    </ul> 
+                                </div> 
+                                </div>
+                            </div> 
+                    </nav>
+            </div>
+        </div>
+
+        <div class="back-img" style="background-image: url(assets/img/breadcrumb.jpg);">
+            <div class="container">
+                    <div class="row">
+                        <div class="page-heading">
+                            <h2>About Us</h2>
+                        <div>
+                            <ul class="breadcrumb-list ">
+                                <li>
+                                    <a class="texx" href="">Home</a>
+                                </li>
+                                <li><i class="fa-solid fa-angles-right"></i></li>
+                                <li>About Us</li>
+                            </ul>
+                        </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+<main>
+
+        <section class="about-section section-padding fix">
+                <div class="container">
+                    <div class="about-wrapper-2">
+                        <div class="row g-5">
+                            <div class="col-lg-6">
+                                <div class="about-image">
+                                   <img src="assets/img/dd03 (1).jpg" alt="img">
+                                    <div class="shape-image float-bob-y">
+                                        <img src="assets/img/dd04.png" alt="img">
+                                    </div>
+                                    <div class="group-image float-bob-x">
+                                        <img src="assets/img/ddgroup.png" alt="img">
+                                    </div>
+                                    <div class="about-image-4">
+                                        <img src="assets/img/dd05.jpg" alt="img">
+                                        <div class="plane-shape">
+                                            <img src="assets/img/ddplane-shape2 (1).png" alt="img">
+                                        </div>
+                                        <div class="circle-image">
+                                            <img src="assets/img/ddcircle.png" alt="img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="about-contents">
+                                    <div class="section-titles">
+                                        <span class="sub-titles wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                                            Get About Us
+                                        </span>
+                                        <h2 class="wow fadeInUp wow" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                                            We're Strived Only For The
+                                            Best In The World
+                                        </h2>
+                                    </div>
+                                    <p class="wow fadeInUp wow pt-2" data-wow-delay=".5s" style="visibility: visible; animation-delay: 0.5s; animation-name: fadeInUp;">
+                                        There are many variations of passages of  available, but the majority have suffered alteration in some form, by injected humour words which don't look even slightly believable injected humour words which
+                                    </p>
+                                    <div class="about-itemt d-flex gap-5 pt-4 wow fadeInUp wow" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                                        <div class="about-icon-itemt d-flex gap-2">
+                                            <div class="icont">
+                                                <img src="assets/img/vcheck.png" alt="img">
+                                            </div>
+                                            <div class="contentds">
+                                                <h5>
+                                                    Easy Booking <br> System
+                                                </h5>
+                                            </div>
+                                        </div>
+                                        <div class="texte">
+                                            <p>
+                                                Our hotel also prides itself on <br> offering exceptional services.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="about-itemt d-flex gap-5 pt-5 pb-5 wow fadeInUp wow" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                                        <div class="about-icon-itemt d-flex gap-2">
+                                            <div class="icont">
+                                                <img src="assets/img/vcheck.png" alt="img">
+                                            </div>
+                                            <div class="contentds">
+                                                <h5>
+                                                    Easy Booking <br> System
+                                                </h5>
+                                            </div>
+                                        </div>
+                                        <div class="texte">
+                                            <p>
+                                                Our hotel also prides itself on <br> offering exceptional services.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <a href="tour-details.html" class="themes-btn wow fadeInUp wow" data-wow-delay=".7s" style="visibility: visible; animation-delay: 0.7s; animation-name: fadeInUp;">Discover More<i class="coni fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="mt-5">
+            <div class="sectionpad" style="background-image: url(assets/img/travel-bg.jpg);">
+                    <div class="shape11"><img src="assets/img/plane-shape1.png" alt=""></div>
+                    <div class="shape12"><img src="assets/img/plane-shape2.png" alt=""></div>
+                    <div class="container">
+                        <div class="row g-5">
+                                <div class="col-lg-6 line-l">
+                                    <div class="span-text">
+                                        <span class="text-success wow fadeInUp">Are You ready to Travel?</span>
+                                        <h2 class="wow fadeInUp" data-wow-delay=".2s">World Leading Online Ture <br> Booking Platfrom</h2>
+                                    </div>
+                                        <p class="wow fadeInUp wow" data-wow-delay=".3s">
+                                            There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                        </p>
+
+                                    <div class="pt-3">
+                                        <div class="line-shapes">
+                                        <div><img src="assets/img/line-shape.png" alt="img"></div>
+                                        </div>
+
+                                        <div class="respon align-items-center gap-5 wow fadeInUp"data-wow-delay=".6s">
+                                            <div class="d-flex gap-3 align-items-center">
+                                                    <div class="iconss">
+                                                        <img src="assets/img/08.svg" alt="img">
+                                                    </div>
+                                                    <div class="contents">
+                                                        <h5>
+                                                            Most Adventure <br> 
+                                                            Tour Ever
+                                                        </h5>
+                                                    </div>
+                                            </div>
+                                            <div class="circle-iconsss d-flex gap-4 pt-3 m-2">  
+                                                    <div class="conss">
+                                                    <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                                    </div>
+                                                    <div class="">
+                                                        <h5>
+                                                            There are many variations of <br>
+                                                            passages of available,
+                                                        </h5>
+                                                    </div>
+                                            </div>
+                                        </div>
+                                    
+                                    
+                                    <div class="pt-5">
+                                        <div class="respon align-items-center gap-5 wow fadeInUp" data-wow-delay=".8s">
+                                            <div class="d-flex gap-3 align-items-center">
+                                                    <div class="iconss">
+                                                        <img src="assets/img/08.svg" alt="img">
+                                                    </div>
+                                                    <div class="contents">
+                                                        <h5>
+                                                            Most Adventure <br> 
+                                                            Tour Ever
+                                                        </h5>
+                                                    </div>
+                                            </div>
+                                            <div class="circle-iconsss d-flex gap-4 pt-3 m-2">  
+                                                    <div class="conss">
+                                                        <i class="fa-solid fa-check" style="color: #ffffff;"></i>
+                                                    </div>
+                                                    <div class="">
+                                                        <h5>
+                                                            There are many variations of <br>
+                                                            passages of available,
+                                                        </h5>
+                                                    </div>
+                                            </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="link-1 wow fadeInUp"data-wow-delay=".9s">
+                                        <a class="link-2 text-white" href="">
+                                            Contact Us
+                                            <i class="fa-solid fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            
+                                <div class="col-lg-6">
+                                    <div class="wow fadeInUp d-flex align-items-center justify-content-center" data-wow-delay=".9s">
+                                        <img src="assets/img/man-image.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+            </div>
+        </section>
+
+        <section class="counter-section theme-bg fix section-bg-3">
+            <div class="container">
+                <div class="counter-wrapper-3">
+                    <div class="counter-items wow fadeInUp wow" data-wow-delay=".2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                        <div class="icon">
+                            <img src="assets/img/y35.svg" alt="img">
+                        </div>
+                        <div class="counter-content">
+                            <h2><span class="count">100,000</span>+</h2>
+                            <p>Our Explorers</p>
+                        </div>
+                    </div>
+                    <div class="counter-items wow fadeInUp wow" data-wow-delay=".4s" style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInUp;">
+                        <div class="icon">
+                            <img src="assets/img/y36.svg" alt="img">
+                        </div>
+                        <div class="counter-content">
+                            <h2><span class="count">5,000</span>+</h2>
+                            <p>Destinations</p>
+                        </div>
+                    </div>
+                    <div class="counter-items wow fadeInUp wow" data-wow-delay=".6s" style="visibility: visible; animation-delay: 0.6s; animation-name: fadeInUp;">
+                        <div class="icon">
+                            <img src="assets/img/y37.svg" alt="img">
+                        </div>
+                        <div class="counter-content">
+                            <h2><span class="count">10,000</span>+</h2>
+                            <p>More Trips</p>
+                        </div>
+                    </div>
+                    <div class="counter-items style-2 wow fadeInUp wow" data-wow-delay=".8s" style="visibility: visible; animation-delay: 0.8s; animation-name: fadeInUp;">
+                        <div class="icon">
+                            <img src="assets/img/y38.svg" alt="img">
+                        </div>
+                        <div class="counter-content">
+                            <h2><span class="count">2,000</span>+</h2>
+                            <p>Luxary Hotel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section fix section-padding">
+            <div class="jip-shape float-bob-x">
+                <img src="assets/img/jip.png" alt="img">
+            </div>
+            <div class="container">
+                <div class="section-title text-center">
+                    <span class="sub-title wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                        Meet with Guide
+                    </span>
+                    <h2 class="wow fadeInUp wow" data-wow-delay=".2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">Tour Guide</h2>
+                </div>
+                <div class="row rows">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp wow" data-wow-delay=".2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                        <div class="team-card-item">
+                            <div class="team-image">
+                                <img src="assets/img/card (1 ).jpg" alt="img">
+                            </div>
+                            <div class="team-content">
+                                <h4><a href="team-details.html">Darlene Robertson</a></h4>
+                                <p>Tourist Guide</p>
+                                <div class="social-profile">
+                                    <ul>
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                    <span class="plus-btn"><i class="fas fa-share-alt"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp wow" data-wow-delay=".4s" style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInUp;">
+                        <div class="team-card-item">
+                            <div class="team-image">
+                                <img src="assets/img/card(2).jpg" alt="img">
+                            </div>
+                            <div class="team-content">
+                                <h4><a href="team-details.html">Leslie Alexander</a></h4>
+                                <p>Tourist Guide</p>
+                                <div class="social-profile">
+                                    <ul>
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                    <span class="plus-btn"><i class="fas fa-share-alt"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp wow" data-wow-delay=".6s" style="visibility: visible; animation-delay: 0.6s; animation-name: fadeInUp;">
+                        <div class="team-card-item">
+                            <div class="team-image">
+                                <img src="assets/img/card(3).jpg" alt="img">
+                            </div>
+                            <div class="team-content">
+                                <h4><a href="team-details.html">Ralph Edwards</a></h4>
+                                <p>Tourist Guide</p>
+                                <div class="social-profile">
+                                    <ul>
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                    <span class="plus-btn"><i class="fas fa-share-alt"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp wow" data-wow-delay=".8s" style="visibility: visible; animation-delay: 0.8s; animation-name: fadeInUp;">
+                        <div class="team-card-item">
+                            <div class="team-image">
+                                <img src="assets/img/card(4).jpg" alt="img">
+                            </div>
+                            <div class="team-content">
+                                <h4><a href="team-details.html">Kathryn Murphy</a></h4>
+                                <p>Tourist Guide</p>
+                                <div class="social-profile">
+                                    <ul>
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    </ul>
+                                    <span class="plus-btn"><i class="fas fa-share-alt"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial-section section-padding fix bg-cover" style="background-image: url(assets/img/Ltestimonial-bg.jpg);">
+            <div class="container">
+                <div class="testimonial-wrapper-3">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-6 wow fadeInUp wow" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                            <div class="testimonial-image">
+                                <img src="assets/img/L03.png" alt="img">
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="testimonial-content">
+                                <div class="section-titles">
+                                    <span class="sub-title wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                                        Testimonial
+                                    </span>
+                                    <h2 class="wow fadeInUp wow" data-wow-delay=".2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                                        Travelers Love Our locals
+                                    </h2>
+                                </div>
+                                <div class="swiper testimonial-slider3 swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden">
+                                    <div class="swiper-wrapper" id="swiper-wrapper-89b232510f410364bf" aria-live="off" style="transition-duration: 2000ms; transform: translate3d(-1332px, 0px, 0px);"><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-next" data-swiper-slide-index="2" style="width: 636px; margin-right: 30px;" role="group" aria-label="3 / 3">
+                                            <div class="testimonial-card-items">
+                                                <div class="client-info-items">
+                                                    <div class="client-in">
+                                                        <div class="client-image">
+                                                            <img src="assets/img/Lclient-4.png" alt="img">
+                                                        </div>
+                                                        <div class="content-th">
+                                                            <h4>
+                                                                Kathryn Murphy
+                                                            </h4>
+                                                            <p>
+                                                                Web Designer
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="37" viewBox="0 0 50 37" fill="none">
+                                                            <path d="M0 0V37L18.75 18.5V0H0ZM31.25 0V37L50 18.5V0H31.25Z" fill="#63AB45"></path>
+                                                       </svg>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    There are many variations of passages of the Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide swiper-slide-prev" data-swiper-slide-index="0" style="width: 636px; margin-right: 30px;" role="group" aria-label="1 / 3">
+                                            <div class="testimonial-card-items">
+                                                <div class="client-info-items">
+                                                    <div class="client-info">
+                                                        <div class="client-image">
+                                                            <img src="assets/img/Lclient-4.png" alt="img">
+                                                        </div>
+                                                        <div class="content">
+                                                            <h4>
+                                                                Kathryn Murphy
+                                                            </h4>
+                                                            <p>
+                                                                Web Designer
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="37" viewBox="0 0 50 37" fill="none">
+                                                            <path d="M0 0V37L18.75 18.5V0H0ZM31.25 0V37L50 18.5V0H31.25Z" fill="#63AB45"></path>
+                                                       </svg>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    There are many variations of passages of the Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="1" style="width: 636px; margin-right: 30px;" role="group" aria-label="2 / 3">
+                                            <div class="testimonial-card-items">
+                                                <div class="client-info-items">
+                                                    <div class="client-info">
+                                                        <div class="client-image">
+                                                            <img src="assets/img/Lclient-4.png" alt="img">
+                                                        </div>
+                                                        <div class="content">
+                                                            <h4>
+                                                                Kathryn Murphy
+                                                            </h4>
+                                                            <p>
+                                                                Web Designer
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="37" viewBox="0 0 50 37" fill="none">
+                                                            <path d="M0 0V37L18.75 18.5V0H0ZM31.25 0V37L50 18.5V0H31.25Z" fill="#63AB45"></path>
+                                                       </svg>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    There are many variations of passages of the Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide swiper-slide-next" data-swiper-slide-index="2" style="width: 636px; margin-right: 30px;" role="group" aria-label="3 / 3">
+                                            <div class="testimonial-card-items">
+                                                <div class="client-info-items">
+                                                    <div class="client-info">
+                                                        <div class="client-image">
+                                                            <img src="assets/img/Lclient-4.png" alt="img">
+                                                        </div>
+                                                        <div class="content">
+                                                            <h4>
+                                                                Kathryn Murphy
+                                                            </h4>
+                                                            <p>
+                                                                Web Designer
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="37" viewBox="0 0 50 37" fill="none">
+                                                            <path d="M0 0V37L18.75 18.5V0H0ZM31.25 0V37L50 18.5V0H31.25Z" fill="#63AB45"></path>
+                                                       </svg>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    There are many variations of passages of the Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    <div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-prev" data-swiper-slide-index="0" role="group" aria-label="1 / 3" style="width: 636px; margin-right: 30px;">
+                                            <div class="testimonial-card-items">
+                                                <div class="client-info-items">
+                                                    <div class="client-info">
+                                                        <div class="client-image">
+                                                            <img src="assets/img/Lclient-4.png" alt="img">
+                                                        </div>
+                                                        <div class="content">
+                                                            <h4>
+                                                                Kathryn Murphy
+                                                            </h4>
+                                                            <p>
+                                                                Web Designer
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="icon">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="37" viewBox="0 0 50 37" fill="none">
+                                                            <path d="M0 0V37L18.75 18.5V0H0ZM31.25 0V37L50 18.5V0H31.25Z" fill="#63AB45"></path>
+                                                       </svg>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    There are many variations of passages of the Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+                                                </p>
+                                            </div>
+                                        </div></div>
+                                <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+                                <div class="array-button">
+                                    <button class="array-prev" tabindex="0" aria-label="Next slide" aria-controls="swiper-wrapper-b593b3143bd7b164">
+                                        <i class="fa-regular fa-arrow-up"></i>
+                                    </button>
+                                    <button class="array-next" tabindex="0" aria-label="Previous slide" aria-controls="swiper-wrapper-b593b3143bd7b164">
+                                        <i class="fa-regular fa-arrow-down"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer-section fix bg-coverss" style="background-image: url(assets/img/footer-bg.jpg);">
+            <div class="container">
+                <div class="footer-widget-wrapper-new">
+                    <div class="row">
+                        <div class="col-xl-4 col-lg-5 col-md-8 col-sm-6 wow fadeInUp wow bg-secondarys" data-wow-delay=".2s" style="visibility: visible; animation-delay: 0.2s; animation-name: fadeInUp;">
+                            <div class="single-widget-items text-center">
+                                <div class="widget-head">
+                                    <a href="index.html">
+                                        <img src="assets/img/logo (1).png" alt="img">
+                                    </a>
+                                </div>
+                                <div class="footer-content text-white">
+                                    <h3>Subscribe Newsletter</h3>
+                                    <p>Get Our Latest Deals and Update</p>
+                                    <div class="footer-input">
+                                        <input type="email" id="email2" placeholder="Your email address">
+                                        <button class="newsletter-btn theme-btn mt-2" type="submit">
+                                            Subscribe <i class="fa-sharp fa-regular fa-arrow-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="social-icon d-flex justify-content-center">
+                                        <a href="#"><i class="fabss fab fa-facebook-f"></i></a>
+                                        <a href="#"><i class="fabss fab fa-twitter"></i></a>
+                                        <a href="#"><i class="fabss fab fa-linkedin-in"></i></a>
+                                        <a href="#"><i class="fabss fab fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-3 col-md-4 col-sm-6 ps-lg-5 wow fadeInUp wow" data-wow-delay=".4s" style="visibility: visible; animation-delay: 0.4s; animation-name: fadeInUp;">
+                            <div class="single-widget-items">
+                                <div class="widget-head">
+                                   <h4>Quick Links</h4>
+                                </div>
+                                <ul class="list-items">
+                                    <li>
+                                        <a href="index.html">
+                                            Home 
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index.html">
+                                            About Us  
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="news.html">
+                                            Blog
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Services 
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Tour 
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 ps-lg-5 wow fadeInUp wow" data-wow-delay=".6s" style="visibility: visible; animation-delay: 0.6s; animation-name: fadeInUp;">
+                            <div class="single-widget-items">
+                                <div class="widget-head">
+                                   <h4>Services</h4>
+                                </div>
+                                <ul class="list-items">
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Wanderlust Adventures  
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Globe Trotters Travel
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Odyssey Travel Services
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Jet Set Journeys
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tour-details.html">
+                                            Dream Destinations Travel
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 ps-xl-5 wow fadeInUp wow" data-wow-delay=".6s" style="visibility: visible; animation-delay: 0.6s; animation-name: fadeInUp;">
+                            <div class="single-widget-items">
+                                <div class="widget-head">
+                                   <h4>Contact Us</h4>
+                                </div>
+                                <div class="contact-infoss">
+                                    <div class="contact-itemsss">
+                                        <div class="iconss">
+                                            <i class="fa-regular fa-location-dot"></i>
+                                        </div>
+                                        <div class="contentss">
+                                            <h6>Shapla, Rangpur, <br>
+                                                Bangladesh
+                                            </h6>
+                                        </div>
+                                    </div>
+                                    <div class="contact-itemsss">
+                                        <div class="iconss">
+                                         <i class="fa-regular fa-envelope"></i>
+                                        </div>
+                                        <div class="contentss">
+                                         <h6>
+                                             <a href="mailto:info@bdesh.com">info@bdesh.com</a> 
+                                         </h6>
+                                      </div>
+                                    </div>
+                                    <div class="contact-itemsss">
+                                       <div class="iconss">
+                                          <i class="fa-solid fa-phone"></i>
+                                       </div>
+                                       <div class="contentss">
+                                           <h6>
+                                               <a href="tel:+8801737988775">+880 1737 988 775</a> <br>
+                                               <a href="tel:+8801601988775">+880 1601 988 775</a>
+                                           </h6>
+                                       </div>
+                                   </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                <div class="footer-bottom">
+                    <div class="footer-wrapper">
+                        <p class="wow fadeInUp" data-wow-delay=".3s" style="visibility: visible; animation-delay: 0.3s; animation-name: fadeInUp;">
+                            Copyright © <span>BDESH,</span> All Rights Reserved.
+                        </p>
+                        <ul class="bottom-listsss wow fadeInUp" data-wow-delay=".5s" style="visibility: visible; animation-delay: 0.5s; animation-name: fadeInUp;">
+                            <p></p>
+                            <p>Terms of use    Privacy Environmental Policy</p>
+                        </ul>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </footer>
+
+
+</main>
+   
+<div id="search-warp" class="search-warp">
+    <i class="fas fa-times search-close open" id="search-close"></i>
+    <div class="d-flex h-100 justify-content-center align-items-center">
+
+        <form action="#" method="get" style="width:100%; max-width:450px;">
+            <input type="text" name="s" class="search-input" placeholder="Search...">
+        </form>
+
+    </div>
+</div>
+
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/vendor/slick/slick.min.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="index.js"></script>  
+</body>
+</html>
+
+
+                
+        
